@@ -25,7 +25,7 @@
 
 - [CPLP · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/CPLP/material) — 8 documentos.
 - [Mate 3 · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Mate3/material) — 2 documentos.
-- [Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes) — resumen cavernícola propio + exámenes.
+- [Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes) — resumen cavernícola propio por unidad (23 capítulos) + exámenes.
 - [Concurrente · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente/material) — resumen de teoría.
 - [Proyecto de Software · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/ProyectoDeSoftware/material) — especificación y distribución.
 

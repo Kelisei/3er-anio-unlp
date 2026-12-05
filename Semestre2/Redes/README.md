@@ -6,7 +6,7 @@
 
 ## Resumen propio
 
-- [`Resumen_Cavernicola_Redes.md`](Resumen_Cavernicola_Redes.md) — capa de enlace y capa de red, en nuestra voz.
+- [`Resumen_Cavernicola_Redes/`](Resumen_Cavernicola_Redes/README.md) — 23 unidades: capa de enlace (01–11) y capa de red (12–23), una por capítulo, en nuestra voz.
 
 ## Práctica
 
