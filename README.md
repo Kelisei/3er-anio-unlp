@@ -23,7 +23,7 @@ Cada carpeta mezcla teoría, prácticas y resoluciones. Los artefactos de build 
 
 ## Material extra
 
-Archivos sumados desde Drive/Codealo a las carpetas de cada materia:
+Archivos sumados desde Drive/Discord a las carpetas de cada materia:
 
 - `Semestre1/CPLP/material/` — notas, prácticas 1/3/4/5, resumen teórico y resumen 4–7.
 - `Semestre1/Mate3/material/` — variables aleatorias continuas y resumen de conjuntos/probabilidad.
