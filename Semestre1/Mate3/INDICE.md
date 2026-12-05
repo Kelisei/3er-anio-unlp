@@ -4,19 +4,19 @@
 
 [← Índice del año](../../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Prácticas
 
-- `Practicas 1-2-3.pdf` — prácticas de la materia.
-- `resolucion del parcial jueves 16 de mayo.pdf` — parcial resuelto.
-- `resolución del parcial sábado 18de mayo.pdf` — parcial resuelto.
-- `material/` — material extra:
-  - `3c- VARIABLES ALEATORIAS CONTINUAS.docx`
-  - `Matematica monke brain.docx`
+- [Prácticas 1-2-3 (PDF)](Practicas%201-2-3.pdf)
+
+## Material útil
+
+- [Variables aleatorias continuas](material/3c-%20VARIABLES%20ALEATORIAS%20CONTINUAS.docx)
+- [Matemática monke brain](material/Matematica%20monke%20brain.docx)
 
 ## Parciales
 
 - [Parcial jueves 16 de mayo](resolucion%20del%20parcial%20jueves%2016%20de%20mayo.pdf)
-- [Parcial sábado 18 de mayo](resolución%20del%20parcial%20sábado%2018de%20mayo.pdf)
+- [Parcial sábado 18 de mayo](resoluci%C3%B3n%20del%20parcial%20s%C3%A1bado%2018de%20mayo.pdf)
 
 ## Correlativas
 

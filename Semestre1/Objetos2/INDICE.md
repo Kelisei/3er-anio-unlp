@@ -4,15 +4,17 @@
 
 [← Índice del año](../../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Teoría
 
-- `teoria/` — `OO2 teoría resumen.pdf`.
-- `Patrones/` — `Cuadernillo Patrones 2024.pdf`.
-- `Refactoring/` — `Cuadernillo Refactoring 2024.pdf`.
-- `Explicaciones practica OO2/` — explicaciones de las prácticas 6–15.
-- `Parciales/` — parciales de la materia.
-- `Frameworks/` — material de frameworks.
-- `Cheatsheet estructuras oo2.pdf` — resumen de estructuras.
+- [Teoría OO2 (PDF)](teoria/OO2%20teor%C3%ADa%20resumen.pdf)
+- [Cheatsheet de estructuras](Cheatsheet%20estructuras%20oo2.pdf)
+- [Cuadernillo de patrones](Patrones/Cuadernillo%20Patrones%202024.pdf)
+- [Cuadernillo de refactoring](Refactoring/Cuadernillo%20Refactoring%202024.pdf)
+
+## Prácticas
+
+- [Explicaciones de la práctica OO2](Explicaciones%20practica%20OO2/)
+- [Frameworks](Frameworks/)
 
 ## Parciales
 

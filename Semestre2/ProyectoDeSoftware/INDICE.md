@@ -4,10 +4,10 @@
 
 [← Índice del año](../../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Material útil
 
-- `material/Distribucion.docx` — distribución de tareas del proyecto.
-- `material/Rateos fibonacci.docx` — rateos y ejercicios de Fibonacci.
+- [Distribución de tareas](material/Distribucion.docx)
+- [Rateos y Fibonacci](material/Rateos%20fibonacci.docx)
 
 ## Correlativas
 

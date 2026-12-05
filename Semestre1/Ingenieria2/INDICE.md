@@ -4,12 +4,16 @@
 
 [← Índice del año](../../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Teoría
 
-- `Teoria/` — clases y resumen de teoría.
-- `HU/` — historias de usuario.
-- `django_test/` — práctica con Django.
-- `README.md` — portada del repo.
+- [Teoria/](Teoria/) — clases y resumen.
+- [Resumen de teoría (PDF)](Teoria/Resumen%20teor%C3%ADa%20de%20ingenier%C3%ADa%202.pdf)
+- [Resumen de teoría (DOCX)](Teoria/Resumen%20teor%C3%ADa%20de%20ingenier%C3%ADa%202.docx)
+
+## Prácticas
+
+- [Historias de usuario (HU/)](HU/)
+- [Práctica con Django](django_test/)
 
 ## Correlativas
 

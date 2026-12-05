@@ -4,21 +4,28 @@
 
 [← Índice del año](../../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
+## Teoría
+
+- [Teorías y resúmenes](teorias/)
+- [Kurose - Redes de computadoras (PDF)](Kurose%20-%20Redes%20de%20computadoras.pdf)
+
+## Prácticas
+
+- [Práctica 1](practica1/)
+- [Práctica 2](practica2/)
+- [Práctica 3](practica3/)
+- [Práctica 4](practica4/)
+- [Práctica 5](practica5/)
+- [Práctica 6](practica6/)
+- [Práctica 7](practica7/)
+- [Práctica 8](practica8/)
+- [Práctica 9](practica9/)
+- [Práctica 10](practica10/)
+
 ## Resumen propio
 
-- [`Resumen_Cavernicola_Redes/`](Resumen_Cavernicola_Redes/README.md) — 23 unidades:
-  - **Capa de enlace (01–11):** terminología, servicios, implementación, errores, acceso múltiple, LAN, MAC, ARP, Ethernet, switches, PPP, MPLS.
-  - **Capa de red (12–23):** Internet y funciones, IPv4, direcciones especiales, direccionamiento fijo, subnetting, CIDR, datagrama, ruteo, ICMP, DHCP, NAT, IPv6.
-- [`Resumen_Cavernicola_Redes.pdf`](Resumen_Cavernicola_Redes/Resumen_Cavernicola_Redes.pdf) — PDF compilado.
-
-## Práctica
-
-- `practica1/` a `practica10/` — prácticas de la materia.
-- `teorias/` — material teórico.
-- `Kurose - Redes de computadoras.pdf` — bibliografía.
-- `material/` — exámenes resueltos y vacíos:
-  - `examenes_respondido__mini_resumen.excalidraw` y `.png`
-  - `examenes_vacio.excalidraw`
+- [Resumen Cavernícola por unidad](Resumen_Cavernicola_Redes/README.md)
+- [PDF compilado](Resumen_Cavernicola_Redes/Resumen_Cavernicola_Redes.pdf)
 
 ## Parciales
 

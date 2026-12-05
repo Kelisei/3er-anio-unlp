@@ -4,23 +4,38 @@
 
 [← Índice del año](../../INDICE.md) · [← Índice central](https://github.com/Kelisei/facultad#plan-2021)
 
-## Contenido del repo
+## Teoría
 
-- `Teoría 1.pdf`, `Teoría 2.pdf`, `Teoría 3.pdf` — teoría.
-- `Programación concurrente clase 2` a `clase 5` — clases en `.docx` y `.pdf`.
-- `Teoria conceptos importantes MC.docx` / `.pdf` — repaso de memoria compartida.
-- `practica1/` a `practica5/` — prácticas.
-- `practicaRepasoMC/` y `practicaRepasoMD/` — repasos de memoria compartida y distribuida.
-- `Parciales/` — parciales de la materia.
-- `material/Resumen Teoria MD.docx` — resumen de teoría de memoria distribuida.
+- [Teoría 1](Teor%C3%ADa%201.pdf)
+- [Teoría 2](Teor%C3%ADa%202.pdf)
+- [Teoría 3](Teor%C3%ADa%203.pdf)
+- [Conceptos importantes de memoria compartida](Teoria%20conceptos%20importantes%20MC.pdf)
+- [Clase 2](Programacion%20concurrente%20clase%202.pdf)
+- [Clase 3](Programacion%20concurrente%20clase%203.pdf)
+- [Clase 4](Programacion%20concurrente%20clase%204.pdf)
+- [Clase 5](Programaci%C3%B3n%20concurrente%20clase%205.pdf)
+
+## Prácticas
+
+- [Práctica 1](practica1/)
+- [Práctica 2](practica2/)
+- [Práctica 3](practica3/)
+- [Práctica 4](practica4/)
+- [Práctica 5](practica5/)
+- [Repaso memoria compartida](practicaRepasoMC/)
+- [Repaso memoria distribuida](practicaRepasoMD/)
+
+## Material útil
+
+- [Resumen de teoría de memoria distribuida](material/Resumen%20Teoria%20MD.docx)
 
 ## Parciales
 
-- [Parciales de memoria compartida](Parciales/MC/) — 2022, 2023 y recuperatorios.
+- [Parciales de memoria compartida](Parciales/MC/)
 - [Parcial 03-05-2023](Parciales/MC/parcial03_05_2023.md)
 - [Parcial 11-10-2022](Parciales/MC/parcial11_10_22.md)
 - [Recuperatorio 2024](Parciales/MC/recuperatorio2024.md)
-- [Parciales de memoria distribuida](Parciales/MD/) — fotos y enunciados.
+- [Parciales de memoria distribuida](Parciales/MD/)
 
 ## Correlativas
 
