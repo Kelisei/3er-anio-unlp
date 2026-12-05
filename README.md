@@ -17,9 +17,10 @@ Resoluciones y material de tercer año de Informática (UNLP), organizado por se
 ## Semestre 2
 
 - `Concurrente`
+- `ProyectoDeSoftware`
 - `Redes`
 
-Cada carpeta mezcla teoría, prácticas y resoluciones. Los artefactos de build y los entornos virtuales no se versionan.
+Cada carpeta mezcla teoría, prácticas y resoluciones. Cada materia tiene su `INDICE.md` con contenido, correlativas y vuelta al índice del año. Los artefactos de build y los entornos virtuales no se versionan.
 
 ## Material extra
 
