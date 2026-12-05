@@ -76,3 +76,21 @@ docs/_build/
 
 *.css
 Objetos2/ejercicios/ejercicio6/VSCodeUserSetup-x64-1.88.1.exe
+
+# Build y artefactos
+target/
+out/
+obj/
+node_modules/
+.venv/
+venv/
+*.o
+*.obj
+*.exe
+*.dll
+*.tmp
+# IDE y sistema
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
