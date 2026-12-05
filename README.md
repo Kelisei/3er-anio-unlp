@@ -21,6 +21,16 @@ Resoluciones y material de tercer año de Informática (UNLP), organizado por se
 
 Cada carpeta mezcla teoría, prácticas y resoluciones. Los artefactos de build y los entornos virtuales no se versionan.
 
+## Material extra
+
+Archivos sumados desde Drive/Codealo a las carpetas de cada materia:
+
+- `Semestre1/CPLP/material/` — notas, prácticas 1/3/4/5, resumen teórico y resumen 4–7.
+- `Semestre1/Mate3/material/` — variables aleatorias continuas y resumen de conjuntos/probabilidad.
+- `Semestre2/Redes/material/` — resúmenes de capa de red y enlace, exámenes resueltos y vacíos.
+- `Semestre2/Concurrente/material/` — resumen de teoría de memoria distribuida/concurrencia.
+- `Semestre2/ProyectoDeSoftware/material/` — especificación del proyecto y distribución del trabajo.
+
 ---
 
 Parte del [índice de la facultad](https://github.com/Kelisei/facultad).

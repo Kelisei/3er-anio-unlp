@@ -19,6 +19,15 @@
 |---|---|---|---|
 | `SI304` | Redes y Comunicaciones | [Semestre2/Redes](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes) | — |
 | `SI301` | Programación Concurrente | [Semestre2/Concurrente](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente) | — |
+| `SI305` | Proyecto de Software | [Semestre2/ProyectoDeSoftware](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/ProyectoDeSoftware) | — |
+
+## Material extra
+
+- [CPLP · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/CPLP/material) — 8 documentos.
+- [Mate 3 · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre1/Mate3/material) — 2 documentos.
+- [Redes · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Redes/material) — resúmenes, exámenes y previews.
+- [Concurrente · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/Concurrente/material) — resumen de teoría.
+- [Proyecto de Software · material](https://github.com/Kelisei/3er-anio-unlp/tree/main/Semestre2/ProyectoDeSoftware/material) — especificación y distribución.
 
 ## Correlativas y materias relacionadas
 
