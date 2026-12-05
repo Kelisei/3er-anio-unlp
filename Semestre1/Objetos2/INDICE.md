@@ -14,6 +14,12 @@
 - `Frameworks/` — material de frameworks.
 - `Cheatsheet estructuras oo2.pdf` — resumen de estructuras.
 
+## Parciales
+
+- [Carpeta de parciales](Parciales/)
+- [Parcial 10-6-2023](Parciales/10-6-2023_OO2/)
+- [Parcial 1-6-2015](Parciales/1-6-2015_OO2/)
+
 ## Correlativas
 
 - `SI206` — Orientación a Objetos 1 — [OO1](https://github.com/Kelisei/OO1/blob/main/INDICE.md)

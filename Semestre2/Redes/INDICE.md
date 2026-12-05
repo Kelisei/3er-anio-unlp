@@ -20,6 +20,14 @@
   - `examenes_respondido__mini_resumen.excalidraw` y `.png`
   - `examenes_vacio.excalidraw`
 
+## Parciales
+
+- [Exámenes resueltos + mini resumen](material/examenes_respondido__mini_resumen.excalidraw)
+- [Preview de exámenes resueltos](material/examenes_respondido__mini_resumen.png)
+- [Exámenes vacíos para practicar](material/examenes_vacio.excalidraw)
+- [Resumen primer parcialito (PDF)](teorias/Resumen%20RyC%20primer%20parcialito.pdf)
+- [Resumen segundo parcialito (PDF)](teorias/Resumen%20RyC%20segundo%20parcialito.pdf)
+
 ## Correlativas
 
 - `SI102` — Matemática 2

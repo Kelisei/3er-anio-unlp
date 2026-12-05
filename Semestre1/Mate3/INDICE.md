@@ -13,6 +13,11 @@
   - `3c- VARIABLES ALEATORIAS CONTINUAS.docx`
   - `Matematica monke brain.docx`
 
+## Parciales
+
+- [Parcial jueves 16 de mayo](resolucion%20del%20parcial%20jueves%2016%20de%20mayo.pdf)
+- [Parcial sábado 18 de mayo](resolución%20del%20parcial%20sábado%2018de%20mayo.pdf)
+
 ## Correlativas
 
 - `SI102` — Matemática 2

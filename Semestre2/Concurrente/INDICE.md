@@ -14,6 +14,14 @@
 - `Parciales/` — parciales de la materia.
 - `material/Resumen Teoria MD.docx` — resumen de teoría de memoria distribuida.
 
+## Parciales
+
+- [Parciales de memoria compartida](Parciales/MC/) — 2022, 2023 y recuperatorios.
+- [Parcial 03-05-2023](Parciales/MC/parcial03_05_2023.md)
+- [Parcial 11-10-2022](Parciales/MC/parcial11_10_22.md)
+- [Recuperatorio 2024](Parciales/MC/recuperatorio2024.md)
+- [Parciales de memoria distribuida](Parciales/MD/) — fotos y enunciados.
+
 ## Correlativas
 
 - `SI204` — Introducción a los Sistemas Operativos — [ISO](https://github.com/Kelisei/ISO/blob/main/INDICE.md)
